@@ -16,6 +16,7 @@ Currently, we are working on improving the evaluation functions, increasing the 
 * Engine Testing with EPD implementation
     * Bratko-Kopec Test, Silent But Deadly Test, Louguet Chess Test II 
 * Draw by repetition implementation using Zobrist, and 50-move rule implementation
+* Improve move generation speed
 
 ---
 ### Baselines
