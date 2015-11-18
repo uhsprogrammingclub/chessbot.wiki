@@ -18,6 +18,7 @@ Currently, we are working on improving the evaluation functions, increasing the 
 * Draw by repetition implementation using Zobrist, and 50-move rule implementation
 * Improve move generation speed
 * Late move reductions for increased search performance as seen [here](https://chessprogramming.wikispaces.com/Late+Move+Reductions)
+* Automated Tuning 
 
 ---
 ### Baselines
