@@ -14,7 +14,7 @@ Currently, we are working on improving the evaluation functions, increasing the 
 * Static Exchange Evaluations (for move ordering, quiescence, etc.)
 * Increase efficiency of EPD function
 * Engine Testing with EPD implementation
-    * Bratko-Kopec Test, Silent But Deadly Test, Louguet Chess Test II 
+    * Bratko-Kopec Test, Silent But Deadly Test, Louguet Chess Test II, One Hour Test 
 * Draw by repetition implementation using Zobrist, and 50-move rule implementation
 * Improve move generation speed
 * Improve opening book
