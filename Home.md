@@ -29,4 +29,4 @@ Currently, we are working on improving the evaluation functions, increasing the 
 These are the baseline results (found from using the automated testing feature) to which you should be constantly comparing to. Any negative deviations from these baselines should be closely examined. We will indicate which of these should vary machine to machine.
 
 - Bratko Kopec test positions: 8/24 with 5 seconds per move; 9/24 with 1 minute per move
-- Win At Chess Suite: Time Allowed: 5000 Number Correct: 72/100
+- Win At Chess Suite: Time Allowed: 5000 Number Correct: 159/300
