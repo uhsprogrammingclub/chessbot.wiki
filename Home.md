@@ -7,7 +7,7 @@ Currently, we are working on improving the evaluation functions, increasing the 
 ---
 ### To Do:
 
-*Fix the SAN print out so it accounts for multiple pieces being able to move to the same spot
+* Fix the SAN print out so it accounts for multiple pieces being able to move to the same spot
 * Create _original_ Piece-Square tables for all pieces (currently only has Knight table).
 * Add pawn structure analysis
 * Add king safety analysis (related to pawn structure)
