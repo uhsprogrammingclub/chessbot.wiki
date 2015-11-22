@@ -25,6 +25,12 @@ Currently, we are working on improving the evaluation functions, increasing the 
 * Automated Tuning 
 
 ---
+### Errors
+
+* Issues with repetition
+* End-game does not come to a conclusion because sides do not know how to finish (50-move rule might help this)
+
+---
 ### Baselines
 
 These are the baseline results (found from using the automated testing feature) to which you should be constantly comparing to. Any negative deviations from these baselines should be closely examined. We will indicate which of these should vary machine to machine.
