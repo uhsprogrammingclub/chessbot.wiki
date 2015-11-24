@@ -40,3 +40,6 @@ These are the baseline results (found from using the automated testing feature) 
     * With pawn structure evaluations: 9/24 with 10 seconds per move; 11/24 with 1 minutes per move
 
 - Win At Chess Suite: Time Allowed: 5000 Number Correct: 159/300
+
+- Perft 10 Tests:
+    * Perft test finished successfully in 8.958 mins (With bitboards)
