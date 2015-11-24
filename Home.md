@@ -42,4 +42,4 @@ These are the baseline results (found from using the automated testing feature) 
 - Win At Chess Suite: Time Allowed: 5000 Number Correct: 159/300
 
 - Perft 10 Tests:
-    * Perft test finished successfully in 8.958 mins (With bitboards)
+    * Perft test finished successfully in 103.07 mins (With bitboards)
