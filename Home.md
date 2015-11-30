@@ -9,20 +9,18 @@ Currently, we are working on improving the evaluation functions, increasing the 
 
 * Fix the SAN print out so it accounts for multiple pieces being able to move to the same spot
 * Create _original_ Piece-Square tables for all pieces (currently only has Knight table).
-* Add pawn structure analysis
+* Improve pawn structure analysis, test current algorithms 
 * Add king safety analysis (related to pawn structure)
 * Encourage rooks to remain on open files or semi-open files
-* Static Exchange Evaluations (for move ordering, quiescence, etc.)
+* Employ Static Exchange Evaluations in move reordering
 * Increase efficiency of EPD function
 * Engine Testing with EPD implementation
     * Bratko-Kopec Test, Silent But Deadly Test, Louguet Chess Test II, One Hour Test 
-* Draw by repetition implementation using Zobrist, and 50-move rule implementation
-* Improve move generation speed
-* Improve opening book
+* Improve Nodes Per Second - needs to find a way to increase speed
 * Add end game tables 
-* Machine Learning
 * Late move reductions for increased search performance as seen [here](https://chessprogramming.wikispaces.com/Late+Move+Reductions)
-* Automated Tuning 
+* Proper tournament testing
+* Improved time management analysis with proper extensions and support of all times
 
 ---
 ### Errors
